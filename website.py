@@ -4,14 +4,20 @@ from flask import Flask, render_template
 app = Flask(__name__)
 
 #Creates a route decorator
-#/ just goes to the homepage
+#Main page
+#http://127.0.0.1:5001/home
+@app.route('/home')
+def homepage():
+    return render_template("homepage.html")
+
+#/ just goes to the example page
 #http://127.0.0.1:5001/
 @app.route('/')
 def home():
     creators="Andrew Martin"
     basic_list=["Robotics", "HMI", 2000]
 
-    return render_template("homepage.html", 
+    return render_template("example.html", 
     given_list=basic_list,
     authors=creators)
 

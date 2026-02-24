@@ -1,20 +1,5 @@
-<h1>Hello Everyone</h1>
-<p>This is a webpage</p>
+{% extends 'base.html' %}
 
-<h2>Lists</h2>
-<p>{{given_list}}</p>
-<p>Field: {{given_list[0]}}</p>
-<p>Use: {{given_list[1]}}</p>
-<p>Number: {{given_list[2]}}</p>
-
-<h2>Logic</h2>
-{% for item in given_list %}
-    {%if item == 2000 %}
-        {{ item + 1 }}<br>
-    {% else %} 
-        {{item}}<br> 
-    {% endif %}
-{% endfor %}
-
-<h3>Authors</h3>
-<p>This is a webpage created by {{authors}}</p>
+{% block content %}
+<p>This website is here to show </p>
+{% endblock %}
